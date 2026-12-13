@@ -17,6 +17,10 @@ nicht automatisch frei kommerziell weiterverwendbar.
 - [`KI_Datenschutzregelwerk_Adalbert_Pojda.md`](./KI_Datenschutzregelwerk_Adalbert_Pojda.md)
   – Regelwerk zum Umgang mit personenbezogenen Daten in KI-Werkzeugen
   (Version 1.0, Stand 31.08.2026).
+- [`KI_Dokumentenschema_Adalbert_Pojda.md`](./KI_Dokumentenschema_Adalbert_Pojda.md)
+  – Dokumentenschema für KI-Werkzeuge, insbesondere Microsoft Copilot,
+  inklusive Text für „Anpassen von Copilot“ (Version 0.1, Entwurf,
+  Stand 13.12.2026, noch nicht freigegeben).
 
 ## Anweisung für ein Sprachmodell
 
